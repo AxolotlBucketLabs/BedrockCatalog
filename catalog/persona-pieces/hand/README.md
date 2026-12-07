@@ -2,10 +2,10 @@
 
 # Hand
 
-1,370 items in 1 pages.
+1,388 items in 1 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 1,370 | [Open page](./page-001.md) |
+| 1 | 1 to 1,388 | [Open page](./page-001.md) |

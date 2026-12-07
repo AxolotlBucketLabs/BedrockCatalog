@@ -2,10 +2,10 @@
 
 # Legs
 
-761 items in 1 pages.
+770 items in 1 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 761 | [Open page](./page-001.md) |
+| 1 | 1 to 770 | [Open page](./page-001.md) |

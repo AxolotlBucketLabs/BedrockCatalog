@@ -2,11 +2,11 @@
 
 # Bottom
 
-2,389 items in 2 pages.
+2,429 items in 2 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 1,450 | [Open page](./page-001.md) |
-| 2 | 1,451 to 2,389 | [Open page](./page-002.md) |
+| 1 | 1 to 1,449 | [Open page](./page-001.md) |
+| 2 | 1,450 to 2,429 | [Open page](./page-002.md) |

@@ -2,26 +2,26 @@
 
 # Persona Pieces
 
-19 confirmed types with 37,627 items.
+19 confirmed types with 38,270 items.
 
 | Type | Items | Catalog |
 | --- | ---: | --- |
-| Arms | 931 | [Browse](./arms/README.md) |
-| Back | 4,217 | [Browse](./back/README.md) |
-| Bottom | 2,389 | [Browse](./bottom/README.md) |
-| Capes | 25 | [Browse](./capes/README.md) |
-| Dress | 114 | [Browse](./dress/README.md) |
+| Arms | 943 | [Browse](./arms/README.md) |
+| Back | 4,306 | [Browse](./back/README.md) |
+| Bottom | 2,429 | [Browse](./bottom/README.md) |
+| Capes | 26 | [Browse](./capes/README.md) |
+| Dress | 117 | [Browse](./dress/README.md) |
 | Eyes | 57 | [Browse](./eyes/README.md) |
-| Face Accessory | 2,005 | [Browse](./face-accessory/README.md) |
+| Face Accessory | 2,030 | [Browse](./face-accessory/README.md) |
 | Facial Hair | 39 | [Browse](./facial-hair/README.md) |
-| Feet | 1,970 | [Browse](./feet/README.md) |
+| Feet | 2,001 | [Browse](./feet/README.md) |
 | Hair | 139 | [Browse](./hair/README.md) |
-| Hand | 1,370 | [Browse](./hand/README.md) |
-| Head | 8,282 | [Browse](./head/README.md) |
-| High Pants | 1,512 | [Browse](./high-pants/README.md) |
-| Hood | 3,769 | [Browse](./hood/README.md) |
-| Legs | 761 | [Browse](./legs/README.md) |
+| Hand | 1,388 | [Browse](./hand/README.md) |
+| Head | 8,417 | [Browse](./head/README.md) |
+| High Pants | 1,547 | [Browse](./high-pants/README.md) |
+| Hood | 3,845 | [Browse](./hood/README.md) |
+| Legs | 770 | [Browse](./legs/README.md) |
 | Mouth | 35 | [Browse](./mouth/README.md) |
-| Outerwear | 3,672 | [Browse](./outerwear/README.md) |
+| Outerwear | 3,739 | [Browse](./outerwear/README.md) |
 | Skin | 37 | [Browse](./skin/README.md) |
-| Top | 6,303 | [Browse](./top/README.md) |
+| Top | 6,405 | [Browse](./top/README.md) |

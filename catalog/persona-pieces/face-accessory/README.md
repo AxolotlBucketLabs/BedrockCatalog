@@ -2,11 +2,11 @@
 
 # Face Accessory
 
-2,005 items in 2 pages.
+2,030 items in 2 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 1,466 | [Open page](./page-001.md) |
-| 2 | 1,467 to 2,005 | [Open page](./page-002.md) |
+| 1 | 1 to 1,465 | [Open page](./page-001.md) |
+| 2 | 1,466 to 2,030 | [Open page](./page-002.md) |

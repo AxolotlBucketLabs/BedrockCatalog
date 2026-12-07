@@ -2,11 +2,11 @@
 
 # Feet
 
-1,970 items in 2 pages.
+2,001 items in 2 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 1,458 | [Open page](./page-001.md) |
-| 2 | 1,459 to 1,970 | [Open page](./page-002.md) |
+| 1 | 1 to 1,457 | [Open page](./page-001.md) |
+| 2 | 1,458 to 2,001 | [Open page](./page-002.md) |

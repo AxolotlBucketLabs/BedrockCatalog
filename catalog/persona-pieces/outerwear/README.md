@@ -2,12 +2,12 @@
 
 # Outerwear
 
-3,672 items in 3 pages.
+3,739 items in 3 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 1,460 | [Open page](./page-001.md) |
-| 2 | 1,461 to 2,919 | [Open page](./page-002.md) |
-| 3 | 2,920 to 3,672 | [Open page](./page-003.md) |
+| 1 | 1 to 1,459 | [Open page](./page-001.md) |
+| 2 | 1,460 to 2,915 | [Open page](./page-002.md) |
+| 3 | 2,916 to 3,739 | [Open page](./page-003.md) |

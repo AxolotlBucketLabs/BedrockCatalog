@@ -2,14 +2,14 @@
 
 # Top
 
-6,303 items in 5 pages.
+6,405 items in 5 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 1,446 | [Open page](./page-001.md) |
-| 2 | 1,447 to 2,903 | [Open page](./page-002.md) |
-| 3 | 2,904 to 4,354 | [Open page](./page-003.md) |
-| 4 | 4,355 to 5,813 | [Open page](./page-004.md) |
-| 5 | 5,814 to 6,303 | [Open page](./page-005.md) |
+| 1 | 1 to 1,445 | [Open page](./page-001.md) |
+| 2 | 1,446 to 2,901 | [Open page](./page-002.md) |
+| 3 | 2,902 to 4,355 | [Open page](./page-003.md) |
+| 4 | 4,356 to 5,811 | [Open page](./page-004.md) |
+| 5 | 5,812 to 6,405 | [Open page](./page-005.md) |

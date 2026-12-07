@@ -2,12 +2,12 @@
 
 # Hood
 
-3,769 items in 3 pages.
+3,845 items in 3 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 1,448 | [Open page](./page-001.md) |
-| 2 | 1,449 to 2,901 | [Open page](./page-002.md) |
-| 3 | 2,902 to 3,769 | [Open page](./page-003.md) |
+| 1 | 1 to 1,446 | [Open page](./page-001.md) |
+| 2 | 1,447 to 2,897 | [Open page](./page-002.md) |
+| 3 | 2,898 to 3,845 | [Open page](./page-003.md) |

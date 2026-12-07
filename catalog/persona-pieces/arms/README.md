@@ -2,10 +2,10 @@
 
 # Arms
 
-931 items in 1 pages.
+943 items in 1 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 931 | [Open page](./page-001.md) |
+| 1 | 1 to 943 | [Open page](./page-001.md) |

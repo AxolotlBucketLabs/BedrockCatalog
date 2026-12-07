@@ -2,7 +2,7 @@
 
 # Capes (Page 1 of 1)
 
-Items 1 to 25 of 25.
+Items 1 to 26 of 26.
 
 [JSON data](../../../data/persona-pieces.json).
 
@@ -27,6 +27,7 @@ Items 1 to 25 of 25.
 | <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/51395295-8a0c-485e-b775-4d26ce8ad312/one_vanilla_cape_thumbnail_0.png" width="64" alt=""> | One Vanilla | Minecraft | fce20ac3-e80b-4c00-8230-d815c8a0665c |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/a2788b12-921d-4ce5-8f3f-8afef13dbea4/cape_pride_Thumbnail_0.png" width="64" alt=""> | Progress Pride Cape | Minecraft | ed58fd42-c8ef-07f9-b14d-257a4fc0f4b6 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/0416755e-200a-4c9e-9290-91b5734330f6/cape_twitch_Thumbnail_0.png" width="64" alt=""> | Purple Heart Cape | Minecraft | 07adfe62-a54b-49b4-9d93-10c6c2079a76 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/277cb906-28a6-43f6-ab64-f2739a5d4f0d/snow_golem_Thumbnail_0.png" width="64" alt=""> | Snow Golem Cape | Minecraft | 0b739d24-eb36-4d54-b926-6ddefde7c7fa |
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/7b6368e8-2953-4142-949d-bb4d4d7040ce/cape_pancape_thumbnail_0.png" width="64" alt=""> | The Pan Cape! | Minecraft | 16b85199-ee73-4fb1-b2a1-0f35ee4e759c |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/d10d3cb0-f692-4053-b3fa-18ee63fa9272/cape_pancape_thumbnail_0.png" width="64" alt=""> | The Pan Cape! | Minecraft | ef479b6d-7072-47aa-8985-0f025cd24cdb |
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/6ae16c1d-3e78-40f2-9ca6-f6d52e3a1300/twisted_cape_Thumbnail_0.png" width="64" alt=""> | Twisted Cape | Minecraft | d2cb08df-c477-47a7-97ec-00771ef62586 |

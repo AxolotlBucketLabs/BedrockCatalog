@@ -2,10 +2,10 @@
 
 # Capes
 
-25 items in 1 pages.
+26 items in 1 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 25 | [Open page](./page-001.md) |
+| 1 | 1 to 26 | [Open page](./page-001.md) |

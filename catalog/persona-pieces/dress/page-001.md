@@ -2,7 +2,7 @@
 
 # Dress (Page 1 of 1)
 
-Items 1 to 114 of 114.
+Items 1 to 117 of 117.
 
 [JSON data](../../../data/persona-pieces.json).
 
@@ -41,14 +41,17 @@ Items 1 to 114 of 114.
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/35ca1ed4-4f5b-4520-b389-1d4f5f041974/Cute_Bunny_Bottoms_Thumbnail_0.png" width="64" alt=""> | Cute Bunny Bottoms | Octovon | 571df2e6-8c30-230d-3e29-db73b1cb1bde |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/b25d1c03-812e-4f87-b80f-699f3d3e762b/Cute_Flower_Shorts_Thumbnail_0.png" width="64" alt=""> | Cute Flower Shorts | Plank | 3b8b3193-f925-08b9-863a-155a76be8a5c |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/6ba4314e-d352-479e-b7af-b55372d4115b/cute_goth_skirt_Thumbnail_0.png" width="64" alt=""> | Cute Goth Skirt | Fun Creators | 436bea98-b6e3-cb95-fb6e-27f7c5a12692 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/b1c571ba-9857-422c-9120-c2071fb0e36b/Cute_Goth_Skirt_Thumbnail_0.png" width="64" alt=""> | Cute Goth Skirt | Octovon | 32fad7ef-6265-94de-0dd9-49bbf8d42ef2 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/bd6e3aa5-4ee4-495f-8ccd-6843cf8162ad/cute_pants_Thumbnail_0.png" width="64" alt=""> | Cute Pants | Mazario Studios | 9c00db6f-b1aa-bd21-988f-09c9b0e63e20 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/2cda6baf-4ca9-48f3-b386-fff30ebf1775/skirt_with_hearts_Thumbnail_0.png" width="64" alt=""> | Cute Skirt | Aypierre | ada95618-bf13-5a3f-a9fa-e8f9c13660b6 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/1d6c075e-57ec-4719-919a-f418d0c3384a/cute_skirt_persona_dress_Thumbnail_0.png" width="64" alt=""> | Cute Skirt | Goods Interactive | 15a357a2-211d-6ea5-ba63-e5d9ce37e585 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/bdf89b04-fef7-4896-bbf3-d09b280aadfd/cute_winter_skirt_Thumbnail_0.png" width="64" alt=""> | Cute Winter Skirt | Vatonage | 891f7db7-8af6-bd45-9520-974b995867e0 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/a5d297ab-59a6-4bc6-b357-4ad77e80f2bd/dark_blue_jeans_Thumbnail_0.png" width="64" alt=""> | Dark Blue Jeans | Shapescape | f7a7a21e-ab75-1dab-3fdb-dc919c834f53 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/850190b2-89b5-495a-8656-49db9aa4e38c/d_chains_pants_Thumbnail_0.png" width="64" alt=""> | Dark Chains Pants | Mazario Studios | 6b340c02-dd1b-7b75-ad14-8d0541615c9d |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/71ebb37e-4df8-4a30-9521-f8a7b7940b01/tendril_legs_Thumbnail_0.png" width="64" alt=""> | Dark Tendril Legs | King Cube | 7be570e5-efe2-0ade-52f4-4f23e8bc7ddd |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/eaf7c283-ab1d-48cb-ac43-fe5896eb9e8c/dark_vulcan_pants_Thumbnail_0.png" width="64" alt=""> | Dark Vulcan Pants | Mazario Studios | b9774262-a37a-64d2-1ea5-e0f08ad590c7 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/56db9002-57fd-4c7d-87c9-df0cfadfd841/death_reaper_pants_Thumbnail_0.png" width="64" alt=""> | Death Reaper Pants | Mine-North | 169e2369-3ad0-9eb3-72de-d028dc507839 |
-| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/85ba2f29-651a-49b8-a67b-ad800b3073bd/dino_costume_Thumbnail_0.png" width="64" alt=""> | Dinosaur Costume | Norvale | fc320273-7e45-a8a9-99e3-677fefc42aa9 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/c595924d-3b61-444f-950b-26462c0d56a1/dino_costume_Thumbnail_0.png" width="64" alt=""> | Dinosaur Costume | Norvale | fc320273-7e45-a8a9-99e3-677fefc42aa9 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/958fd083-8b15-4683-94d6-e45810e16012/butt_cape_edgy_thumbnail_0.png" width="64" alt=""> | Ebony Train | Minecraft | 0727a214-028a-4903-8dc2-4e36431a5cf7 |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/97176f45-e96a-40e3-90b0-ec844c544de6/exploding_creeper_pants_Thumbnail_0.png" width="64" alt=""> | Electric Creeper Pants | Mazario Studios | ade95711-ff43-5ce6-0564-06c279fcfa38 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/b4c99069-054d-4e33-81ba-9fc65c860ea7/strangerthings_eleven_pink_dress_Thumbnail_0.png" width="64" alt=""> | Eleven's Pink Dress | Minecraft | f85472d3-dbea-2c52-1d7a-61e353333f36 |
@@ -57,7 +60,7 @@ Items 1 to 114 of 114.
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/c2237e4a-312b-473f-b8ff-c037531d8b63/fairy_dress_top_Thumbnail_0.png" width="64" alt=""> | Fairy Dress | Lothiredon | 8a2c7ae2-8b77-a20c-04a3-db271ad1b88e |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/97fb0ff2-3f8b-448b-ad5f-c8c3a4f6456c/fire_vs_ice_pants_Thumbnail_0.png" width="64" alt=""> | Fire vs Ice Pants | Mazario Studios | d6c44008-1193-a29d-63f6-e7288231db91 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/f91b2ba5-01bf-4b53-ac99-759fab113002/flame_skirt_Thumbnail_0.png" width="64" alt=""> | Flaming Skirt | Starfish Studios | 027cafd8-2b3f-4440-e0a0-f91e7d1b0852 |
-| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/c4834f30-74da-41ad-a088-9783c0912808/digiport_floral_jumpsuit_Thumbnail_0.png" width="64" alt=""> | Floral Jumpsuit | DigiPort | 9276a331-2175-f944-2fae-af24d7059d2c |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/63afb0ba-4428-4f44-85c7-31ee7c0a198a/digiport_floral_jumpsuit_Thumbnail_0.png" width="64" alt=""> | Floral Jumpsuit | DigiPort | 9276a331-2175-f944-2fae-af24d7059d2c |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/d23c703c-ada9-4b93-b532-4cd990ce7ceb/lava_pants_Thumbnail_0.png" width="64" alt=""> | Flowing Lava Pants | TNTgames | 0387e822-6590-ae74-7225-f2f211f2c401 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/d17eb7e6-993d-4768-a31f-21503f60935f/da_flowing_skirt_Thumbnail_0.png" width="64" alt=""> | Flowing Skirt | Dots Aglow | 990ff6ff-8e9d-1184-d341-49cbfc5ec02e |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/49cf19ec-fd7f-4a2a-8b84-019dac568752/Fox_Kit_Pajama_Bottoms_Thumbnail_0.png" width="64" alt=""> | Fox Kit Pajama Bottoms | Octovon | e2659eeb-d35d-059b-3b9a-038f5c9c7a49 |
@@ -79,8 +82,8 @@ Items 1 to 114 of 114.
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/2eee052d-17ed-445d-8ed4-bdbc7be14137/neko_maid_skirt_Thumbnail_0.png" width="64" alt=""> | Neko Maid Skirt | Lore Studios | 2fbdc9fd-7817-75d2-4b0e-b4580d163e30 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/38b48eb8-bd81-462a-ab38-72cd0c50f64e/pink_crystal_legs_Thumbnail_0.png" width="64" alt=""> | Pink Crystal Legs | Mazario Studios | 46561554-6fab-50de-4e11-c97616032e1d |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/6611813d-e48e-46c3-b683-ae846da90807/pink_cute_skirt_Thumbnail_0.png" width="64" alt=""> | Pink Cute Skirt | 2-Tail Productions | 23cb3a06-7715-45b2-7b76-e8eb316379e8 |
-| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/2d1ef778-88e9-4bb4-b0b8-4d8c79b8249a/pinky_pop_skirt_Thumbnail_0.png" width="64" alt=""> | Pink Pop Skirt | Vatonage | a0b5efa0-d7bc-ccdb-f31b-83ed2f61b826 |
-| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/28e0bd54-e7dd-4fbb-96e9-983fa04503e4/pink_skirt_Thumbnail_0.png" width="64" alt=""> | Pink Skirt | Maker Camp srls | 5ca7d3e2-a480-3068-54dc-1a0b86d5fc24 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/12d3ee98-0877-4c49-aa8d-8eb1014569cd/pinky_pop_skirt_Thumbnail_0.png" width="64" alt=""> | Pink Pop Skirt | Vatonage | a0b5efa0-d7bc-ccdb-f31b-83ed2f61b826 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/cc0b8234-7ee8-4da9-a04b-37e37e4f42f5/pink_skirt_Thumbnail_0.png" width="64" alt=""> | Pink Skirt | Maker Camp srls | 5ca7d3e2-a480-3068-54dc-1a0b86d5fc24 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/c85c304a-3d9c-49f4-8d11-0447d2b92b49/pink_skirt_Thumbnail_0.png" width="64" alt=""> | Pink Skirt | Lofi Girl | a549ecef-b7c9-03c2-2a3e-29acaba06b2c |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/fb621137-582a-48a1-b143-a2b9d50d2809/plaid_skirt_Thumbnail_0.png" width="64" alt=""> | Plaid Skirt | Maker Camp srls | fad921ca-bf6a-9efd-6bb6-722a28e34826 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/0f876f81-0c5d-4ef4-a20a-9a93fda07b7a/propvplegs_Thumbnail_0.png" width="64" alt=""> | Pro PvP Legs | Mazario Studios | 8090f549-fb37-0c04-0aa7-8bc54185ae15 |
@@ -88,7 +91,7 @@ Items 1 to 114 of 114.
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/315a160d-ae5d-447c-b83a-9505b631bbb3/puffyblueishdress_bottom-dress_Thumbnail_0.png" width="64" alt=""> | Puffy Blueish Dress | Lebleb | 5c58caa7-e550-2f70-e0ea-7890277c9f72 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/fc35dbd1-b962-4a97-8d59-ad5935e3ed6c/puffypinkdress_bottom-dress_Thumbnail_0.png" width="64" alt=""> | Puffy Pink Dress | Lebleb | 1df06da2-d487-a58a-52f4-477fb9a3fe80 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/c694af2b-1e81-46ff-a79f-d2d6e6780f6c/purple_gold_pants_Thumbnail_0.png" width="64" alt=""> | Purple Gold Pants | Spark Universe | d6345e98-d744-e808-58ec-db3755803720 |
-| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/9a597cec-e070-47d1-a49d-36e7de9bc3c9/Rainbow_Kitty_Skirt_Thumbnail_0.png" width="64" alt=""> | Rainbow Kitty Skirt | Octovon | c243d472-0779-db64-c53f-aa9b017fe125 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/904887bc-2f94-4c58-867a-750a211d36c9/Rainbow_Kitty_Skirt_Thumbnail_0.png" width="64" alt=""> | Rainbow Kitty Skirt | Octovon | c243d472-0779-db64-c53f-aa9b017fe125 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/5b768a66-7698-4fd6-9352-40c50b624518/Rainbow_skirt_Thumbnail_0.png" width="64" alt=""> | Rainbow Skirt | Vatonage | b98506a2-8688-9ab1-a1a4-bb3992f74e0e |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/13c10c23-e2bd-4432-a5da-dc37180cb55b/skirt_pencil_patterned_Thumbnail_0.png" width="64" alt=""> | Raindrop Skirt | Minecraft | 12b7cef6-b994-4663-8ad6-86762e2fb548 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/3c4ca632-9161-47b3-8438-91a5414d7426/pajama_pants_red_Thumbnail_0.png" width="64" alt=""> | Red Pajama Pants | Shapescape | c435ee9e-c704-a54a-34b5-8c43a4657801 |

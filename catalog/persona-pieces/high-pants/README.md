@@ -2,11 +2,11 @@
 
 # High Pants
 
-1,512 items in 2 pages.
+1,547 items in 2 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 1,437 | [Open page](./page-001.md) |
-| 2 | 1,438 to 1,512 | [Open page](./page-002.md) |
+| 1 | 1 to 1,435 | [Open page](./page-001.md) |
+| 2 | 1,436 to 1,547 | [Open page](./page-002.md) |

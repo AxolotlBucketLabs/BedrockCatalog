@@ -2,12 +2,12 @@
 
 # Back
 
-4,217 items in 3 pages.
+4,306 items in 3 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 1,455 | [Open page](./page-001.md) |
-| 2 | 1,456 to 2,920 | [Open page](./page-002.md) |
-| 3 | 2,921 to 4,217 | [Open page](./page-003.md) |
+| 1 | 1 to 1,453 | [Open page](./page-001.md) |
+| 2 | 1,454 to 2,918 | [Open page](./page-002.md) |
+| 3 | 2,919 to 4,306 | [Open page](./page-003.md) |

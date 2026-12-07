@@ -2,10 +2,10 @@
 
 # Dress
 
-114 items in 1 pages.
+117 items in 1 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
-| 1 | 1 to 114 | [Open page](./page-001.md) |
+| 1 | 1 to 117 | [Open page](./page-001.md) |
