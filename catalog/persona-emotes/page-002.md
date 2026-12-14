@@ -2,12 +2,14 @@
 
 # Persona Emotes (Page 2 of 2)
 
-Items 1,456 to 2,296 of 2,296.
+Items 1,456 to 2,299 of 2,299.
 
 [JSON data](../../data/persona-emotes.json).
 
 | Preview | Item | Creator | UUID |
 | --- | --- | --- | --- |
+| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/742bc1c4-83c0-4334-ab85-cc5251aaa94c/animation.benten_hero_thumbnail_0.png" width="64" alt=""> | Posing Like a Hero | Minecraft | 7102c0f7-6113-44f5-b37c-4e94841b0e81 |
+| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/69516e5d-f223-4da0-b096-311ff15106b9/em_diveblocks_possessed_thumbnail_0.png" width="64" alt=""> | Possessed | Diveblocks | eeae484b-c71e-fa1e-631e-df038f92ca2d |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/3c793305-afb0-4c6c-8875-55f0afb4c49a/em_wonder_possessed_thumbnail_0.png" width="64" alt=""> | Possessed | Wonder | 0bbebc2b-03c3-e5a0-ddb2-5dc02b0e52c7 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/3c19092b-9b98-47dd-9762-7a09c25a206c/em_netherpixelstudios_possesed_thumbnail_0.png" width="64" alt=""> | Possessed | Netherpixel | 6cf819db-459a-53b9-207d-0749f2e8a031 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/20a6a903-b906-4cd4-baaa-f8f3691ef501/em_gamefam_possessed_thumbnail_0.png" width="64" alt=""> | Possessed | Gamefam | 507eeaa9-0707-254e-f178-ac7188ff9759 |
@@ -93,6 +95,7 @@ Items 1,456 to 2,296 of 2,296.
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/01e1d7fa-4d9a-4058-b54e-b83f80bf7d89/em_dexity_rizzmoves_thumbnail_0.png" width="64" alt=""> | Rizz Moves | Dexity | 5cec7135-f37e-d970-4442-07b47f25d976 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/89c649d0-b598-4824-8716-32effad68256/em_rko_out_of_nowhere_thumbnail_0.png" width="64" alt=""> | RKO OUT OF NOWHERE! | Maca Designs | 378d8cd2-1198-df2f-a7c8-5f095903ccf8 |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/d687537e-c8e6-4e3d-bb5a-0dcff3d9c808/em_tts_roar_thumbnail_0.png" width="64" alt=""> | Roaaaaaaaaar! | Time Trap Studios | c84cae22-35cf-554d-ec1a-44fcd1679de2 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/5a34c466-69eb-4900-a0c1-22a5200f3115/em_roar_like_shrek_thumbnail_0.png" width="64" alt=""> | Roar Like Shrek | Oreville Studios | c4faddc4-deef-b7c6-7424-7b387d3cc16f |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/74b6b24c-7e51-4482-8a1b-2df70f677579/godzilla_roar_thumbnail_0.png" width="64" alt=""> | Roaring Like Godzilla | Minecraft | 6521948c-7d2c-4ab9-aeb4-ef535327faf7 |
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/3ae10600-8c6b-48bd-92f0-1940efdc6243/em_aurrora_robot_emote_thumbnail_0.png" width="64" alt=""> | Robot | Aurrora | eb14723d-c74d-18d6-92a5-b32a53200fa2 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/46cbe639-39d7-4364-9795-715c28c87814/em_mb_robot_thumbnail_0.png" width="64" alt=""> | Robot | Mod Block | 1120340a-d50a-e3bf-105f-0133a2cb07a8 |

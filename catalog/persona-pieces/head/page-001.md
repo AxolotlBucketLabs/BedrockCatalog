@@ -2,7 +2,7 @@
 
 # Head (Page 1 of 6)
 
-Items 1 to 1,470 of 8,417.
+Items 1 to 1,470 of 8,427.
 
 [JSON data](../../../data/persona-pieces.json).
 
@@ -114,7 +114,7 @@ Items 1 to 1,470 of 8,417.
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/97625f41-1f80-44e1-bf86-725556ec99d6/amethyst.helmet_Thumbnail_0.png" width="64" alt=""> | Amethyst Helmet | Master Duckies | 0cc58b02-1e1b-edc2-e3e5-400ed9f97537 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/ef69efe4-4913-47f4-90de-4acca4adf282/amethyst_knight_Thumbnail_0.png" width="64" alt=""> | Amethyst Knight | Pixelationz Studios | a8b436e9-8355-1cc2-a7fd-e52852e6f4b4 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/f10617c9-531a-4fc3-a57d-9d99b6a9429c/amethyst_tiara_Thumbnail_0.png" width="64" alt=""> | Amethyst Tiara | ADD!T!ONS | 52dc735b-7feb-e054-1a84-a0b3f2a0892d |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/cd36156f-a1e6-428b-9d06-73ea69fe8ef0/mask_amon_Thumbnail_0.png" width="64" alt=""> | Amon's Mask | Gamemode One | 32fb27c1-92c1-3ea6-8ea9-36e9ef7dc197 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/bda3fb1a-6d74-45e2-a680-b5d5c4716cc9/mask_amon_Thumbnail_0.png" width="64" alt=""> | Amon's Mask | Gamemode One | 32fb27c1-92c1-3ea6-8ea9-36e9ef7dc197 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/a5924d6d-3cd3-4646-89cd-590cd2825813/amp_creature_Thumbnail_0.png" width="64" alt=""> | Amp Creature | TNTgames | b4a2e44a-995c-8e53-2eb7-afed86c6b3de |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/51e865ce-b1c8-46bf-8676-fe9fc8c4309b/Anchor_persona_head_Thumbnail_0.png" width="64" alt=""> | Anchor | Minecraft | 8b75272c-b9f0-41e4-56aa-9b3a87a49f29 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/30e27082-0b1c-4866-9b26-805a9e845a20/ancient_dragon_Thumbnail_0.png" width="64" alt=""> | Ancient Dragon | Pixelationz Studios | f673499e-152e-e274-74a9-193a97542466 |
@@ -707,7 +707,7 @@ Items 1 to 1,470 of 8,417.
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/db40b97a-3f7c-4392-9c14-c580acc9a358/blue_silly_head_Thumbnail_0.png" width="64" alt=""> | Blue Silly Head | DogHouse | fb9634d3-a6e6-79d2-71c6-92d38ab82796 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/d1de7217-8420-41a0-8d4b-b4fecbb61169/bsh_personaitem_headwear_Thumbnail_0.png" width="64" alt=""> | Blue Sky Helmet | Lifeboat | 6cc3077a-55e6-a86d-4ae9-4e9aa2bbdd6f |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/c7b3d324-ae0c-4ba1-ad20-7b029c23a463/bluespacehelmet_Thumbnail_0.png" width="64" alt=""> | Blue Space Helmet | MrAniman2 | 58ac70fb-74e1-278f-708a-8763a7dfc2c2 |
-| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/28c1620c-b345-43b2-855f-b1ac1c15ab8e/mask_bluespirit_Thumbnail_0.png" width="64" alt=""> | Blue Spirit Mask | Gamemode One | 43388819-6a03-027d-9ecb-0a53fe0aefc9 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/240e66aa-d714-46a3-8cd4-8f6dcc4182d4/mask_bluespirit_Thumbnail_0.png" width="64" alt=""> | Blue Spirit Mask | Gamemode One | 43388819-6a03-027d-9ecb-0a53fe0aefc9 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/86172c4f-6ed9-415a-b874-51602942db8e/Hat_5_Thumbnail_0.png" width="64" alt=""> | Blue Straw Hat | Hush Designs | a246b54b-23c9-6d8c-bdf4-99ff95719b96 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/3235614e-04d6-4a12-9455-5e78c1f76b4e/top_hat_blue_Thumbnail_0.png" width="64" alt=""> | Blue Top Hat | Polymaps | 28bc34bd-f17e-0706-90dc-755799efaf22 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/05be72cf-2c44-4345-937a-b7fe6d7ce7b2/blue_tv_persona_head_Thumbnail_0.png" width="64" alt=""> | Blue TV Head | Dig Down Studios | 3c96445d-de93-4173-898a-20d1a20e5bc1 |

@@ -2,12 +2,15 @@
 
 # Head (Page 4 of 6)
 
-Items 4,412 to 5,877 of 8,417.
+Items 4,412 to 5,876 of 8,427.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Preview | Item | Creator | UUID |
 | --- | --- | --- | --- |
+| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/31a712c0-6eee-460e-b598-2301abb59820/Legionnaire_Helmet_Thumbnail_0.png" width="64" alt=""> | Legionnaire Helmet | ADD!T!ONS | 6c96295a-7be0-5606-f72d-72013ff9eccb |
+| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/44d48fe9-f1ca-4ccb-9b1d-fb4d72899be2/leia_boussh_Thumbnail_0.png" width="64" alt=""> | Leia's Boushh Mask | Minecraft | 93780e9f-e935-1f52-91be-9412d1500b59 |
+| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/d2199da4-a27c-4844-b5a5-3e3693989da8/tntg_lemonade_Thumbnail_0.png" width="64" alt=""> | Lemonade Head | TNTgames | c5b6c175-027b-0b67-38a6-766e25eb2369 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/41772edb-bd36-4715-96bf-a5b6bea808db/hat_leprechaun_Thumbnail_0.png" width="64" alt=""> | Leprechaun Hat | Enchanted | 2ab445d6-7f23-960a-2a90-5bede269a2d5 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/d1a6cbdc-8d58-4504-a682-6d7cbda66991/leprechaunhat_personaitem_headwear_Thumbnail_0.png" width="64" alt=""> | Leprechaun Hat | Lifeboat | bc3480c3-2fbd-75dd-2750-bc5b64d1e4ec |
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/9da4db2b-8ddc-4e1f-915d-4175bb3577f7/Leprechaun_Hat_Thumbnail_0.png" width="64" alt=""> | Leprechaun Hat | Honeyfrost | 2f6317e5-1e61-e49a-2dd7-fbd71862e89b |
@@ -73,6 +76,7 @@ Items 4,412 to 5,877 of 8,417.
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/048bb9a6-8ffc-4216-b343-e3149fb7ca2f/tntg_longbase_Thumbnail_0.png" width="64" alt=""> | Long Baseball Cap | TNTgames | c0dc26b3-d854-e2e6-001c-9a07923a4c58 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/a8993f98-d248-4b2e-b444-91779b8436ad/headscarf_long_thumbnail_0.png" width="64" alt=""> | Long Headscarf | Minecraft | 295401da-efae-4ca8-89ee-526d6b82b2fd |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/8c8452ea-e86f-477d-a5e1-b1478fd37a65/tntg_longride_Thumbnail_0.png" width="64" alt=""> | Long Trucker Hat | TNTgames | 35ad1aa4-55b5-44de-5185-cdf63fb67770 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/8c2454e1-9a92-42c4-b9d7-390a9f4e0df4/oreville.farquaad_hat_Thumbnail_0.png" width="64" alt=""> | Lord Farquaad Hat | Oreville Studios | 405de400-094a-7540-badb-4d38b25134cf |
 | <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/be84af02-f165-4b44-bc4d-8f3da20105c8/lordofskulls_persona_head_Thumbnail_0.png" width="64" alt=""> | Lord of Skulls | Pathway Studios | 6e8f5d3d-a77d-52e1-1ed0-324cea8cbab6 |
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/a66204c2-21da-43e7-90ba-93c743e5b064/Lost_Astronaut_Headwear_Thumbnail_0.png" width="64" alt=""> | Lost Astronaut Headwear | Waypoint Studios | 2915073e-8988-bbd9-ed20-9b94311d09d0 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/05927faa-5910-4955-bf7d-f671848f649e/lostcrown_Thumbnail_0.png" width="64" alt=""> | Lost Crown | Sova Knights | f624e527-31f5-6e96-78c7-f65f37e899e2 |
@@ -771,6 +775,7 @@ Items 4,412 to 5,877 of 8,417.
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/24142961-60ef-4ca6-92dc-fcc5bd6d8cd5/oni_helmet_Thumbnail_0.png" width="64" alt=""> | Oni Helmet | Cubed Creations | d2c9816a-8ff2-c7c0-6fa4-c7cbeea4b6c7 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/89b9bcae-25eb-4f63-86d3-ecef0ec4be17/oni.mask_Thumbnail_0.png" width="64" alt=""> | Oni Mask | RareLoot | c3da741e-6155-7af0-b31b-f20ed139a0af |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/e51d9ade-d529-4acc-943f-0201a20be926/oni-mask_Thumbnail_0.png" width="64" alt=""> | Oni Mask | Black Arts Studios | 139b7cf6-ae6d-36a8-1644-3c61f66be15c |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/f739862a-85ce-474a-bb71-ce582b9c5e75/oreville.onion_hat_Thumbnail_0.png" width="64" alt=""> | Onion Hat | Oreville Studios | 7e1729ff-2931-d84b-90a5-351cc53117f3 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/ed2063c8-0333-497b-9360-0cc2d9732227/da_tf_op_head_Thumbnail_0.png" width="64" alt=""> | Optimus Prime Helmet | Syclone Studios | f2d80acc-3d40-eec8-2b63-9016f1e0ab08 |
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/7e515694-0067-44c5-aa69-85fec6e52187/orange_Thumbnail_0.png" width="64" alt=""> | Orange | Owls Cubed | c51fbc47-3a94-a076-f978-69973e6c7357 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/f16c2612-78f3-4327-a6af-6e84987c0fad/orange_best_friend_Thumbnail_0.png" width="64" alt=""> | Orange Best Friend | Builders Horizon | a8e17313-1266-a1fd-b0ab-93ce68fbc804 |
@@ -1025,6 +1030,7 @@ Items 4,412 to 5,877 of 8,417.
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/3370da6c-6943-462c-b70e-f52c1aa53272/pinkumbrella_head_Thumbnail_0.png" width="64" alt=""> | Pink Umbrella | Sova Knights | 2a35c0ca-41bd-3a68-97fd-0bdfa388f220 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/b9d32f9d-5c88-45d1-bb25-9d26403c3e83/pinkwardenmask_Thumbnail_0.png" width="64" alt=""> | Pink Warden Mask | MrAniman2 | bc4e0645-01d5-442e-dac8-ab11d32f5ab3 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/ce52eb6c-cbd6-491c-afbb-2bc04622c9cc/cute_shark_head_Thumbnail_0.png" width="64" alt=""> | Pinky | Blu Shutter Bug | d43c561d-214c-8d1c-8448-e962cf306c51 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/8eaeafde-0d1c-4e11-8a0b-793f7d1b2c7f/oreville.pinocchio_hat_Thumbnail_0.png" width="64" alt=""> | Pinocchio Hat | Oreville Studios | fe6a9950-20e8-3494-7655-68955ae3c6f9 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/60d4bd88-59b3-46d3-b49f-f88279539b84/pinstripe_Fedora_Thumbnail_0.png" width="64" alt=""> | Pinstripe Fedora | Double DJ Studios | 48d18d2f-f2c1-c865-dbff-49f9459da917 |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/9edee624-a39c-4bfc-9314-b6a1ea34dee9/piranha_Thumbnail_0.png" width="64" alt=""> | Piranha Head | Owls Cubed | 90f1e738-4fa2-7651-d8ea-175ef95780c5 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/86423282-fc72-4b74-901a-cbbdc1d40593/anime_hat_Thumbnail_0.png" width="64" alt=""> | Pirate Anime Fedora | DogHouse | 27df1872-3134-e075-5e42-0856249f29bf |
@@ -1179,8 +1185,8 @@ Items 4,412 to 5,877 of 8,417.
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/dcd07e55-bac4-4b7f-be35-396e62ede5cd/sq_prohackerhood_Thumbnail_0.png" width="64" alt=""> | Pro Hacker Hood | Scai Quest | 2d3dee4e-8941-8f97-0eca-e62a726bb39e |
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/e8d4fcb9-edce-4ba6-ba81-01dc3644ecc0/rgb_gamer_mob_head_Thumbnail_0.png" width="64" alt=""> | Pro RGB Creeper | The Lucky Petals | b6fb226e-cb55-182c-d3e6-7cfe002ee851 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/c0a8b965-2b7b-4b22-b1ab-11069d138edb/pro_Thumbnail_0.png" width="64" alt=""> | Pro Skill Tag | MobBlocks | 0fef9116-92a2-df4e-dc04-d284708040bd |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/45eeb735-a397-4367-a9a3-76caf53b8873/hat_probendingblue_Thumbnail_0.png" width="64" alt=""> | Pro-bending Blue | Gamemode One | 4ff08ea3-6c03-7bec-1058-a4c36c4ca7cd |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/cb7abfbc-80cf-492c-b78f-cf7290f66723/hat_probendingred_Thumbnail_0.png" width="64" alt=""> | Pro-bending Red | Gamemode One | a8c54a14-7ddd-e186-e9e4-aef83e207445 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/09d622c4-f838-4d7d-94c2-4d11c163f886/hat_probendingblue_Thumbnail_0.png" width="64" alt=""> | Pro-bending Blue | Gamemode One | 4ff08ea3-6c03-7bec-1058-a4c36c4ca7cd |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/963947af-32ca-48b3-a7d4-ce1370d9d091/hat_probendingred_Thumbnail_0.png" width="64" alt=""> | Pro-bending Red | Gamemode One | a8c54a14-7ddd-e186-e9e4-aef83e207445 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/0a117acb-c7ec-4fa0-b525-34d715ee7be0/Prohibited_Head_headwear_Thumbnail_0.png" width="64" alt=""> | Prohibited Head | Diveblocks | ec981a62-80e7-6b68-1d32-175b0515e594 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/33939b61-b7f1-444e-b20e-c7a636ff8142/propeller_hat_Thumbnail_0.png" width="64" alt=""> | Propeller Hat | Oaken | 82e8dcbf-c9c4-05c9-a3b5-a95f1f24e569 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/e8849189-393d-47d8-9f9e-4d4afbad7bcd/propeller_hat_persona_head_Thumbnail_0.png" width="64" alt=""> | Propeller Hat | BLOCKLAB Studios | ac98380e-4f35-bcb0-6c6e-45a24fba4d69 |
@@ -1319,6 +1325,7 @@ Items 4,412 to 5,877 of 8,417.
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/8a66f10d-fe4e-42e1-ad26-1c9bf95ac291/HEADWEAR_PurpleVanguard_Thumbnail_0.png" width="64" alt=""> | Purple Vanguard | Floruit | ad7ee1ce-58f4-4883-037d-4eb282f79ec9 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/65c62a4c-08b7-4382-96b8-516bf2ec5551/P1_all_watching_eye_Thumbnail_0.png" width="64" alt=""> | Purple Watching Eye | Pixels & Blocks | 7523f2d5-d91c-5fef-b9a1-e927734ca882 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/3fb98837-361f-4591-a722-44d62b7dc795/fire_green_purple_demon_skull_Thumbnail_0.png" width="64" alt=""> | Purple-Green Skull | Team Vaeron | 42dfa465-4099-b46f-9260-f2ee5b509c09 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/7235f762-0d3b-4ac2-9a17-6c0bd4be0e52/oreville.puss_in_boots_hat_Thumbnail_0.png" width="64" alt=""> | Puss in Boots Hat | Oreville Studios | fbbe3d95-9499-f1d7-91c3-e7a79da97ef3 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/87c323e9-d414-4caf-93f3-9f417b88cc22/puss_in_boots_hat_Thumbnail_0.png" width="64" alt=""> | Puss in Boots' Hat | Minecraft | e27cd182-be1f-14e4-5337-cebbdd890c48 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/2336fa52-4c38-4ffb-9fdc-8d68b02224bf/rubik_head_Thumbnail_0.png" width="64" alt=""> | Puzzle Creeper Head | Blu Shutter Bug | ed23885a-3c11-8cd0-0416-5d89cac0d239 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/aa7068ea-713e-41e4-af71-ed18179be78c/puzzle_cube_Thumbnail_0.png" width="64" alt=""> | Puzzle Cube Head | The Pocalypse Studios | ae19050a-1bef-7b1d-24b4-8d56f2c67d82 |
@@ -1466,11 +1473,3 @@ Items 4,412 to 5,877 of 8,417.
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/7005aeb7-72f2-4a23-905d-fcd4607222bd/rainbowwavecrown_persona_head_Thumbnail_0.png" width="64" alt=""> | Rainbow Wave Crown | Mob Pie | c397616b-a615-e948-630a-b5c617ad5aca |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/abdfd256-7926-4ecb-929d-fd5b166db30c/wig_Thumbnail_0.png" width="64" alt=""> | Rainbow Wig | Doctor Benx | 011fc76f-df8c-7463-64b1-7827ca9d2a75 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/6fd19adb-c526-4fdd-bf86-f1340783d26f/rainch_personaitem_headwear_Thumbnail_0.png" width="64" alt=""> | Raincloud | Lifeboat | 6afdbc11-7c37-e56a-675e-c2d9ddbc87df |
-| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/15dcea29-77e5-4142-90af-128bd2c10a57/Rainy_Day_Bucket_Hat_Thumbnail_0.png" width="64" alt=""> | Rainy Day Bucket Hat | CHRONICOVERRIDE LLC | 8cecad81-d6a2-7123-1021-49d1b9e403e3 |
-| <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/f2e0b6a1-8189-4764-9f1d-8afb536c6f7e/Rainy_clouds_with_rainbow_Thumbnail_0.png" width="64" alt=""> | Rainy Rainbow Cloud | HorizonBlocks | 44cdd131-2257-5a06-1a7b-e1e4d725d7f1 |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/745358ff-3f17-41a2-ae40-220de2db24e8/ramenhead_Thumbnail_0.png" width="64" alt=""> | Ramen Head | Spectral Studios | 37c85ce1-0df0-2382-de19-dc8c25aa6aa1 |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/342d3147-5c43-49bc-88bd-7f98d25f25f1/Rancher_Hat_Thumbnail_0.png" width="64" alt=""> | Rancher Hat | Cleverlike | 09961eb5-67aa-c8cb-12a4-956d1c5f189a |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/843d72d1-7574-4af6-a14c-91043003737e/Ranger_Hat_Thumbnail_0.png" width="64" alt=""> | Ranger Hat | CompyCraft | b2a5e901-3a6b-b9f1-dd1b-0320cb7cff9c |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/efcbc233-0de0-4387-b108-45a233d6a703/RangerHat_headwear_Thumbnail_0.png" width="64" alt=""> | Ranger Hat | Lebleb | aa7e8780-ebff-6070-7cce-20079800173b |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/fbc66449-40b5-47a5-9cab-f3649096d680/ranger_robotic_head_Thumbnail_0.png" width="64" alt=""> | Ranger Robotic Head | Overtales Studio | 3aaefb81-c4a7-483b-c5df-407102e251bb |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/a52b68f8-1c4d-4118-af00-f88a4f327b81/da_raptor_head_Thumbnail_0.png" width="64" alt=""> | Raptor Head | Dots Aglow | 9279e282-1b51-9d10-c11c-465d6cd9b5b4 |

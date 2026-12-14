@@ -2,12 +2,20 @@
 
 # Head (Page 5 of 6)
 
-Items 5,878 to 7,348 of 8,417.
+Items 5,877 to 7,346 of 8,427.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Preview | Item | Creator | UUID |
 | --- | --- | --- | --- |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/15dcea29-77e5-4142-90af-128bd2c10a57/Rainy_Day_Bucket_Hat_Thumbnail_0.png" width="64" alt=""> | Rainy Day Bucket Hat | CHRONICOVERRIDE LLC | 8cecad81-d6a2-7123-1021-49d1b9e403e3 |
+| <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/f2e0b6a1-8189-4764-9f1d-8afb536c6f7e/Rainy_clouds_with_rainbow_Thumbnail_0.png" width="64" alt=""> | Rainy Rainbow Cloud | HorizonBlocks | 44cdd131-2257-5a06-1a7b-e1e4d725d7f1 |
+| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/745358ff-3f17-41a2-ae40-220de2db24e8/ramenhead_Thumbnail_0.png" width="64" alt=""> | Ramen Head | Spectral Studios | 37c85ce1-0df0-2382-de19-dc8c25aa6aa1 |
+| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/342d3147-5c43-49bc-88bd-7f98d25f25f1/Rancher_Hat_Thumbnail_0.png" width="64" alt=""> | Rancher Hat | Cleverlike | 09961eb5-67aa-c8cb-12a4-956d1c5f189a |
+| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/843d72d1-7574-4af6-a14c-91043003737e/Ranger_Hat_Thumbnail_0.png" width="64" alt=""> | Ranger Hat | CompyCraft | b2a5e901-3a6b-b9f1-dd1b-0320cb7cff9c |
+| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/efcbc233-0de0-4387-b108-45a233d6a703/RangerHat_headwear_Thumbnail_0.png" width="64" alt=""> | Ranger Hat | Lebleb | aa7e8780-ebff-6070-7cce-20079800173b |
+| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/fbc66449-40b5-47a5-9cab-f3649096d680/ranger_robotic_head_Thumbnail_0.png" width="64" alt=""> | Ranger Robotic Head | Overtales Studio | 3aaefb81-c4a7-483b-c5df-407102e251bb |
+| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/a52b68f8-1c4d-4118-af00-f88a4f327b81/da_raptor_head_Thumbnail_0.png" width="64" alt=""> | Raptor Head | Dots Aglow | 9279e282-1b51-9d10-c11c-465d6cd9b5b4 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/c2421d60-5dbc-4056-a6f7-aefccfa55b22/raptor_mask_Thumbnail_0.png" width="64" alt=""> | Raptor Mask | Everbloom Games | a0af6d10-20d4-65fc-c1e3-06fb3161753a |
 | <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/ca93889b-461a-456b-b1e1-2de38bfa1371/geometry.rapunzel_wig_Thumbnail_0.png" width="64" alt=""> | Rapunzel Wig | Everbloom Games | c5f56546-be34-66ec-c18a-dba474ec8d27 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/00dfd336-445c-4ca8-a11e-ea897220640d/BlueAxolotlHat_Thumbnail_0.png" width="64" alt=""> | Rare Axolotl Hat | Hourglass Studios | 9526f135-8076-2ae6-9021-a83ed6ff75e7 |
@@ -633,6 +641,8 @@ Items 5,878 to 7,348 of 8,417.
 | <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/6b49fd45-b3d9-47ee-b353-d63486fbe67d/ruff_Thumbnail_0.png" width="64" alt=""> | Ruff | Maca Designs | 4dc4bc27-65b6-67cd-7c25-7e89aa90277d |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/38882df8-1a26-43b7-ab2c-0ae7b9531106/texture_r_wither_helmet_Thumbnail_0.png" width="64" alt=""> | Ruined Wither Helmet | Overtales Studio | eba1ec26-530c-59a0-27d4-20667e42eb9f |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/ed610b0f-b64c-4b24-ad14-d87700c20c7e/ruler_crown_Thumbnail_0.png" width="64" alt=""> | Ruler Crown | DogHouse | 2e1551d6-5e5b-b6ee-26c5-b4e880dc0fb2 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/154d5073-1f74-4788-8dda-64f4b9f170e2/oreville.rumpelstiltskin_angry_wig_Thumbnail_0.png" width="64" alt=""> | Rumpelstiltskin Angry Wig | Oreville Studios | b47e689c-9434-de1b-aff6-56d4e1de5562 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/51577f73-7a0e-44cb-93bd-c6bca691b419/oreville.rumpelstiltskin_wig_Thumbnail_0.png" width="64" alt=""> | Rumpelstiltskin Wig | Oreville Studios | e7002f29-2511-3cfe-d365-727b9cc24c2a |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/3fa45b87-2ca2-415f-a372-9fd088d7b7b4/rune_head_Thumbnail_0.png" width="64" alt=""> | Rune Head | Starfish Studios | 28707911-4286-f7d2-5135-821139515717 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/78cf2e98-bd4d-4a35-af1b-a12b5a06bdb9/runny_nose_face_Thumbnail_0.png" width="64" alt=""> | Runny Nose Face | 2-Tail Productions | 57442b84-bd5c-9e90-024c-823e382aafdc |
 | <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/08aa629c-6309-4bae-b29e-84732544cb44/ryu_headband_Thumbnail_0.png" width="64" alt=""> | Ryu's Headband | Minecraft | e6269420-4801-66f7-2f60-78468e71774d |
@@ -984,6 +994,7 @@ Items 5,878 to 7,348 of 8,417.
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/88d28202-52af-404d-bf01-329fa9341bf6/da_tf2_shockwave_head_Thumbnail_0.png" width="64" alt=""> | Shockwave Head | Minecraft | fe1a8d1d-676d-6283-fb81-884fc5b62095 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/9eecd0c3-20d1-4946-a2db-56331a2fa783/shoebill_head_Thumbnail_0.png" width="64" alt=""> | Shoebill Stork Head | CompyCraft | 2ee3073c-6353-bdd3-f68e-135a37c2c594 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/47abbe57-bb9f-4ee7-9ca0-148773fd3d5d/tmnt_shredders_helmet_Thumbnail_0.png" width="64" alt=""> | Shredder's Helmet | 57Digital | 855523c5-66aa-ff9a-72f7-02c6927a950c |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/87d88370-a9d3-454a-a1c2-77bd8d474694/oreville.shrek_ears_Thumbnail_0.png" width="64" alt=""> | Shrek Ears | Oreville Studios | 74c20da8-74e7-437e-ae06-6ab901220a29 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/9bdf41a0-1bf9-4eec-880b-daa8a3f7af71/shrek_mascot_head_Thumbnail_0.png" width="64" alt=""> | Shrek Mascot Head | Minecraft | f78f8a4d-c75e-d8cb-3664-f6100ae2ef25 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/b7e94139-012c-4332-88d0-74edfdab1ac9/shrimp_cocktail_thumbnail_0.png" width="64" alt=""> | Shrimp Cocktail | Minecraft | 46bf3467-122e-4b7d-a165-1e4f95a6e2fc |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/b18281be-a70c-41e2-af98-7c9b5926f45a/shrimp_head_Thumbnail_0.png" width="64" alt=""> | Shrimp Head | Doctor Benx | e4b3f013-2306-b244-bf6f-11062f3235fa |
@@ -1467,15 +1478,3 @@ Items 5,878 to 7,348 of 8,417.
 | <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/e4cf3cbc-671d-4459-a9ab-94f0ec895e4d/stick_head_Thumbnail_0.png" width="64" alt=""> | Stick Head | King Cube | f4ad74cc-2a31-7562-22cc-dba3a015fca3 |
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/b5c4cade-91f3-4518-8a4e-e7ecef523c8a/stick_head_Thumbnail_0.png" width="64" alt=""> | Stick Head | Pixel Smile Studios | bda068fa-4a7d-d7f8-b36a-a9076d85b27e |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/00758017-5ec4-4c58-ace7-9f6103ece009/stickman_head_Thumbnail_0.png" width="64" alt=""> | Stickman Head | Aypierre | 30c56b4c-0caa-96af-4ebf-290715641832 |
-| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/b1aad406-a9ca-48b8-a768-8d2205bddcce/stickman_head_Thumbnail_0.png" width="64" alt=""> | Stickman Head | Oaken | ca8e3034-5bea-5f94-5e77-5a76dab632fe |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/770f9900-67bb-49a1-8f0b-2561682f8dd6/stitchedvoid_persona_head_Thumbnail_0.png" width="64" alt=""> | Stitched Void | Netherpixel | 3c2a59b0-72be-efb0-152f-4d27ef7b0927 |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/f68df778-4a34-48f1-b54c-ca3518cfeafc/stoicks_helmet_Thumbnail_0.png" width="64" alt=""> | Stoick's Helmet | Minecraft | bbe3ad34-2277-0a4e-de46-7c6ec209f078 |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/f60a73ce-f278-4430-9382-628955601564/Stone_Dragon_Thumbnail_0.png" width="64" alt=""> | Stone Dragon | Kora Studios | de7b9cd8-245e-24d3-3d53-55239f2dc20e |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/9bf91a7f-0971-417b-8d56-54ff80256420/stone_head_Thumbnail_0.png" width="64" alt=""> | Stone Head | Pixelbiester | 3b90c727-a22c-d881-6dd9-b0ee19946bf1 |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/2c03d875-7bfa-4e17-84db-37ac6a7cfb45/stone_head_Thumbnail_0.png" width="64" alt=""> | Stone Head | Chillcraft | 360ec4b5-7e20-da06-e195-1c935ecee494 |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/1e02ce9f-8419-4f6c-9db0-2c5b150801dc/stone_lady_mask_Thumbnail_0.png" width="64" alt=""> | Stone Lady Mask | Piki Studios | b8adb80f-6245-a5f8-8cb2-b1123fafe959 |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/c4a8d68a-f60d-4fda-9289-3fa52b1c34db/stone_mask_Thumbnail_0.png" width="64" alt=""> | Stone Mask | GoE-Craft | b770c8fd-a97b-01c6-2a80-a3139f3fad17 |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/67f48a03-ef02-45d7-a864-a1c93248914d/stop_light_Thumbnail_0.png" width="64" alt=""> | Stop Light | Giggle Block Studios | af1a048a-a46d-2d6c-7daf-28e91d41c98e |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/6c44d877-0e94-4c29-9b72-a74c5ef3f43a/storm_cloud_Thumbnail_0.png" width="64" alt=""> | Storm Cloud | Foxel Games | c184c839-300f-691e-0506-716748fa6356 |
-| <img src="https://xforgeassets001.xboxlive.com/pf-title-b63a0803d3653643-20ca2/2630929d-707d-4714-a9c6-bccec75f6b84/stormcloud_headwear_Thumbnail_0.png" width="64" alt=""> | Storm Cloud | Cynosia | a9885d3b-804c-5175-fe08-ea323a08c883 |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/331aec95-e59b-4b41-8474-77d825164c5a/storm_head_Thumbnail_0.png" width="64" alt=""> | Storm Head | Waypoint Studios | df85e568-1a67-1f19-868d-34b8618fa89e |

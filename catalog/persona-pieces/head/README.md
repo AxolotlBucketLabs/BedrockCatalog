@@ -2,7 +2,7 @@
 
 # Head
 
-8,417 items in 6 pages.
+8,427 items in 6 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
@@ -11,6 +11,6 @@
 | 1 | 1 to 1,470 | [Open page](./page-001.md) |
 | 2 | 1,471 to 2,939 | [Open page](./page-002.md) |
 | 3 | 2,940 to 4,411 | [Open page](./page-003.md) |
-| 4 | 4,412 to 5,877 | [Open page](./page-004.md) |
-| 5 | 5,878 to 7,348 | [Open page](./page-005.md) |
-| 6 | 7,349 to 8,417 | [Open page](./page-006.md) |
+| 4 | 4,412 to 5,876 | [Open page](./page-004.md) |
+| 5 | 5,877 to 7,346 | [Open page](./page-005.md) |
+| 6 | 7,347 to 8,427 | [Open page](./page-006.md) |

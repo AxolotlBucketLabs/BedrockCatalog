@@ -2,7 +2,7 @@
 
 # Head (Page 2 of 6)
 
-Items 1,471 to 2,939 of 8,417.
+Items 1,471 to 2,939 of 8,427.
 
 [JSON data](../../../data/persona-pieces.json).
 
@@ -858,6 +858,7 @@ Items 1,471 to 2,939 of 8,417.
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/fa846f2e-cb4c-4077-8e2a-d06de97de582/doll_mask_Thumbnail_0.png" width="64" alt=""> | Doll Mask | Nitric Concepts | 6cbffc5c-7725-0c40-feee-fb1ed111d124 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/353a7f2a-2385-41bf-82b2-747de750f1b6/dolphinplushhood_head_Thumbnail_0.png" width="64" alt=""> | Dolphin Plush Hood | CrackedCubes | 0bd2babe-5f39-d3ee-78cf-f06e049cf8f4 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/07330fe6-6750-4c23-aa52-49c0a2ec0d9a/HEADWEAR_Dominus_Thumbnail_0.png" width="64" alt=""> | Dominus | Eco Studios | c7b34ed6-b5d0-ccd6-542b-972690e1ced2 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/7dc5d27f-a528-415b-b910-0ced136cbf6c/oreville.donkey_ears_Thumbnail_0.png" width="64" alt=""> | Donkey Ears | Oreville Studios | e404ab01-1657-bdbf-05e7-3571e9eabd02 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/2cb27949-1739-45c6-bfc5-de2eaecb80de/donuthead_persona_headwear_Thumbnail_0.png" width="64" alt=""> | Donut Head | Geeky Pixels | 29eb7052-85b1-4bc9-bde5-755325ddc457 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/960a08ae-d50d-4db2-ab25-47fae6ba5a12/donuthead_headwear_Thumbnail_0.png" width="64" alt=""> | Donut Head | Box Build | 17a77264-0aed-8cbc-af89-01a6308f10ad |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/e51a58ab-fa27-412c-aa9f-c2b84d80a785/Noob_donut_head_Thumbnail_0.png" width="64" alt=""> | Donut Head | Doctor Benx | a172d358-5dd1-6a3f-2bed-d1c89144f112 |
@@ -1000,6 +1001,7 @@ Items 1,471 to 2,939 of 8,417.
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/c706be3c-596b-491a-9629-e939c32e8411/ducky_hat_Thumbnail_0.png" width="64" alt=""> | Ducky Hat | DogHouse | c7d1f5a7-c14d-70b6-6411-5feed3307f6f |
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/3e4c4763-04f3-468c-87bf-33beabfd5b00/ducky_head_Thumbnail_0.png" width="64" alt=""> | Ducky Head | Aurrora | 264075aa-0689-3e09-8e1f-a9a7669b26a1 |
 | <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/e28b077f-e29a-45c3-afc0-4125c758eb0f/ducky_head_Thumbnail_0.png" width="64" alt=""> | Ducky Head | Dexity | 18970936-419c-90f3-a1b4-5ea5a87c7d7c |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/cee49b50-ba67-4a71-87c7-1deb62cd4760/oreville.duloc_mascot_Thumbnail_0.png" width="64" alt=""> | Duloc Mascot | Oreville Studios | 2831bb4f-7947-709c-ea74-4e2cccf6f0be |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/e508ac19-3749-45f9-99eb-4facc578f6ee/Gym_Dumbbell_Thumbnail_0.png" width="64" alt=""> | Dumbbell | KA Studios | 4162ed11-01fd-6388-321b-4232cb5eebb4 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/c4bbd3d6-a432-4e5a-ae56-2b846b369ca9/dummy.head_Thumbnail_0.png" width="64" alt=""> | Dummy Head | RareLoot | 1f78cc85-194a-3e71-9ae3-b90a011c2b03 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/0291bdd7-0ff5-4072-a18c-415a9c151a0d/twf_dumpsterfire_head_Thumbnail_0.png" width="64" alt=""> | Dumpster Fire | The World Foundry | a011e78d-a8bd-b5fd-971b-735d3ef759b3 |
@@ -1438,6 +1440,7 @@ Items 1,471 to 2,939 of 8,417.
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/eaa90392-3f0b-4884-aa01-f9b47910e181/fiery_horns_Thumbnail_0.png" width="64" alt=""> | Fiery Horns | Team VoidFeather | dceb6994-2f5e-1a0f-0c1c-f84a164a07a2 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/71df26a9-c9c0-49de-a7c3-0da13f3fc21c/horns_Thumbnail_0.png" width="64" alt=""> | Fiery Horns | TNTgames | 0eeca5e1-53ff-edc8-ad2c-0d30228c66bc |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/1efc17dd-cf8f-412f-872e-7803bbca6656/tntg_rg_Thumbnail_0.png" width="64" alt=""> | Fiery Rage | TNTgames | a7700512-e25d-5200-8b43-ce9d45f34e6c |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/d87e7516-ea53-47a5-93a1-eb5626982643/oreville.fiona_ears_Thumbnail_0.png" width="64" alt=""> | Fiona Ears | Oreville Studios | 2df05663-e92a-5f49-98c6-fa3beb464398 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/cef38a48-d9e9-4dce-a3d2-836df96528e4/Fire_Ice_CreeperHeadwear_Thumbnail_0.png" width="64" alt=""> | Fire & Ice Creeper | 100Media | b330c2b9-aacb-49a5-27f2-c10b8fdc0efe |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/affc4874-515b-4418-aaca-dbbe49611d0e/fire_and_ice_crown_Thumbnail_0.png" width="64" alt=""> | Fire & Ice Crown | BLOCKLAB Studios | 8cf6dbd4-7e8e-1f2d-d180-8b26177dc3fe |
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/dec51063-662a-4606-bbb4-0864158716c2/fire_ice_head_orbits_Thumbnail_0.png" width="64" alt=""> | Fire & Ice Head Orbits | 57Digital | 4827afa8-19fb-3e0f-6246-33fc9098c855 |
@@ -1474,6 +1477,3 @@ Items 1,471 to 2,939 of 8,417.
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/2c306037-5a34-45b9-bbe6-21d464aa131a/crown_Thumbnail_0.png" width="64" alt=""> | Fire Crown | Skilendarz | 9307ed7e-1dc8-c8ba-d1fc-6c40031c7399 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/34fadd86-dd4f-4c99-96f7-6fa665414a44/fire_crown_Thumbnail_0.png" width="64" alt=""> | Fire Crown | Netherfly | bce6c9a1-ee83-a3ae-01a7-26e31e8c999c |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/8d239c20-ff58-4252-b838-5d67d2e14b80/Fire_Crown_Thumbnail_0.png" width="64" alt=""> | Fire Crown | Spark Universe | d8ded19a-c60e-6a8d-381a-0de289e8044f |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/efde29dd-153f-4d1b-93d2-207e504eaf1f/unlinked_fire_crown_Thumbnail_0.png" width="64" alt=""> | Fire Crown | Unlinked | 78b6e875-719c-63c0-c7af-71dba3a3e609 |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/9f9cfa74-0018-425b-8d1d-c194e22490a1/fire_crown_Thumbnail_0.png" width="64" alt=""> | Fire Crown | CHRONICOVERRIDE LLC | bcabfd12-3898-958a-2fdd-0eac3ad227e1 |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/9fe5751a-5cc9-4c64-930b-225abcab486d/fire_crown_Thumbnail_0.png" width="64" alt=""> | Fire Crown | ASCENT | bd53f556-e896-e975-e484-107381ba41da |

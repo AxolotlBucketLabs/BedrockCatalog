@@ -2,7 +2,7 @@
 
 # Top
 
-6,405 items in 5 pages.
+6,406 items in 5 pages.
 
 [JSON data](../../../data/persona-pieces.json).
 
@@ -12,4 +12,4 @@
 | 2 | 1,446 to 2,901 | [Open page](./page-002.md) |
 | 3 | 2,902 to 4,355 | [Open page](./page-003.md) |
 | 4 | 4,356 to 5,811 | [Open page](./page-004.md) |
-| 5 | 5,812 to 6,405 | [Open page](./page-005.md) |
+| 5 | 5,812 to 6,406 | [Open page](./page-005.md) |

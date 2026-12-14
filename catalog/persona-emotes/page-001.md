@@ -2,7 +2,7 @@
 
 # Persona Emotes (Page 1 of 2)
 
-Items 1 to 1,455 of 2,296.
+Items 1 to 1,455 of 2,299.
 
 [JSON data](../../data/persona-emotes.json).
 
@@ -490,6 +490,7 @@ Items 1 to 1,455 of 2,296.
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/89ee6947-1b36-41b4-9524-e856deb8f2f7/em_dlvn_mosaku_dance_thumbnail_0.png" width="64" alt=""> | Dance | A30x1 | 6c5a6dc4-fbb7-4404-9e34-eb539309e624 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/abdc440c-00df-4c30-86d8-f0d1ff0bb927/dancebattletnt_thumbnail_0.png" width="64" alt=""> | Dance Battle | TNTgames | 9aac4cd3-fadf-0645-19fa-45d68f7ff204 |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/f198e60d-cf1e-46ff-b29f-9c2773917a41/oreville.dance_dance_dance_thumbnail_0.png" width="64" alt=""> | Dance Dance Dance! | Oreville Studios | 918bdc1f-604c-dcf7-a756-7493502d0e11 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/bd634dd9-27db-421b-b146-e523be4aad92/em_dance_like_pied_piper_thumbnail_0.png" width="64" alt=""> | Dance Like Pied Piper | Oreville Studios | 6b483047-784a-4024-8570-dd6d31570aff |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/24510461-00c8-4e99-b81b-1f9a7acb797d/em_dance_mashup_thumbnail_0.png" width="64" alt=""> | Dance Mashup | Team Workbench | de12940d-d437-8d7c-2097-814b4625319c |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/172c1090-445c-4519-b92e-d067b90f0da8/em_gamefam_dancemashup_thumbnail_0.png" width="64" alt=""> | Dance Mashup | Gamefam | e7144027-1b48-0bf9-176e-532d12081289 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/e5566105-4003-4ec3-8119-54458a4f8106/em_dance_moves_thumbnail_0.png" width="64" alt=""> | Dance Moves | Oaken | 0913010c-6823-5214-a1d5-d565c29ca4ea |
@@ -764,6 +765,7 @@ Items 1 to 1,455 of 2,296.
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/17b746f7-d162-4a09-8930-e86f8ea438bd/fluttering_thumbnail_0.png" width="64" alt=""> | Fluttering | Minecraft | 9c939344-f9d6-4a3a-95a5-f64dd3d94e45 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/401a80bc-3681-496a-94df-8261e81741d6/flux_thumbnail_0.png" width="64" alt=""> | Flux | Blockworks | 65afefb8-8406-762f-9f2c-73f500268fd9 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/9b1dd34d-6730-429f-94e5-e657b3257798/em_fly_away_dance_thumbnail_0.png" width="64" alt=""> | Fly Away Dance | Panascais | f6d881d8-3d4e-46a4-9c35-b91ea0079cf8 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/4204c891-242b-4077-aaa3-b8017a45444d/em_fly_like_donkey_thumbnail_0.png" width="64" alt=""> | Fly Like Donkey | Oreville Studios | ab5a62d0-55cc-42ff-8821-f4615b4f973e |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/9b160fe2-a442-4096-ba2d-5acafe3fe5c9/em_aypierre_flying_emote_thumbnail_0.png" width="64" alt=""> | Flying | Aypierre | 70713ffb-8bd3-d86a-0088-fb6a9a96bd0c |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/4802c0bb-d2f2-4a5d-9126-254f1bdd1880/em_kora_flying_thumbnail_0.png" width="64" alt=""> | Flying | Kora Studios | b3503263-1cc1-5686-c9cf-c2d580a90b0a |
 | <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/04da7a1a-2650-42f8-ac7e-3650e839975e/em_horizonblocks_flying_thumbnail_0.png" width="64" alt=""> | Flying | HorizonBlocks | 74363923-7fb1-655a-a88d-6fcb1bde1ab2 |
@@ -1461,5 +1463,3 @@ Items 1 to 1,455 of 2,296.
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/c2afb583-49f7-4480-8859-12ad16f48301/em_portal_posing_thumbnail_0.png" width="64" alt=""> | Portal Posing | Team Workbench | ade7e4d9-d8c4-a369-ab18-dfd0094bc34a |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/127687e7-129e-46c0-bb18-2827a44dc8d0/em_dlb_portals_thumbnail_0.png" width="64" alt=""> | Portals | Dalibu Studios | d0aeb251-fa2a-f323-839c-6637935232df |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/6e45bec0-b17e-4aaf-9141-da9c43017be7/em_jfcrafters_posing_thumbnail_0.png" width="64" alt=""> | Posing | JFCrafters | b857c207-5c5e-6e55-f9d6-0839aaaae22d |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/742bc1c4-83c0-4334-ab85-cc5251aaa94c/animation.benten_hero_thumbnail_0.png" width="64" alt=""> | Posing Like a Hero | Minecraft | 7102c0f7-6113-44f5-b37c-4e94841b0e81 |
-| <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/69516e5d-f223-4da0-b096-311ff15106b9/em_diveblocks_possessed_thumbnail_0.png" width="64" alt=""> | Possessed | Diveblocks | eeae484b-c71e-fa1e-631e-df038f92ca2d |

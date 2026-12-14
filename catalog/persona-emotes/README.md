@@ -2,11 +2,11 @@
 
 # Persona Emotes
 
-2,296 items in 2 pages.
+2,299 items in 2 pages.
 
 [JSON data](../../data/persona-emotes.json).
 
 | Page | Items | Catalog |
 | ---: | ---: | --- |
 | 1 | 1 to 1,455 | [Open page](./page-001.md) |
-| 2 | 1,456 to 2,296 | [Open page](./page-002.md) |
+| 2 | 1,456 to 2,299 | [Open page](./page-002.md) |

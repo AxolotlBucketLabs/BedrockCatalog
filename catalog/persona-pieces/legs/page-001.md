@@ -2,7 +2,7 @@
 
 # Legs (Page 1 of 1)
 
-Items 1 to 770 of 770.
+Items 1 to 771 of 771.
 
 [JSON data](../../../data/persona-pieces.json).
 
@@ -448,6 +448,7 @@ Items 1 to 770 of 770.
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/d0fe3f99-e9a2-4423-9995-09d7c4c784dc/pantschain_Thumbnail_0.png" width="64" alt=""> | Pants chain | ShapeStudio | b1263aa1-699c-c222-675a-78ecbc144e61 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/a04a3287-955c-4119-b8c8-e862d3ee2fd9/RGB_pants_Thumbnail_0.png" width="64" alt=""> | Particules RGB Pants | Endorah | ad8d9f37-d6d9-fe97-825b-b9313483392c |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/e46b5ec5-bece-4a0c-a08e-cb0f81757ef5/party_legs_Thumbnail_0.png" width="64" alt=""> | Party Legs | Dodo Studios | a5e2c52a-9128-f20b-fc2d-bcaa37139653 |
+| <img src="https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/25dc2944-3a73-4ef2-98ce-88f85d3292a3/pavi_wooden_leg_Thumbnail_0.png" width="64" alt=""> | Pavi’s Wooden Prosthetic Leg | Gamemode One | 95be25db-940e-1e23-8534-5f148c83a621 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/2f371f5b-a1ed-4e1c-a24a-7a333a6d8956/pawn_legs_Thumbnail_0.png" width="64" alt=""> | Pawn Legs | Maca Designs | db071392-6247-78da-2122-d6a967985275 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-20ca2/dec43850-963f-4601-8b23-38250a0c6718/leg_pegleg_thumbnail_0.png" width="64" alt=""> | Peg Leg | Minecraft | f89952ee-3324-475b-83a2-7414b8ebe186 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/8cc3b400-05fb-4a06-88d3-7629927b446d/peglegs_personaitem_legs_Thumbnail_0.png" width="64" alt=""> | Peg Leg | Lifeboat | a6596cdf-2463-496f-b24d-a7d8169f14d3 |

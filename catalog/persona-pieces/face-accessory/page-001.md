@@ -2,7 +2,7 @@
 
 # Face Accessory (Page 1 of 2)
 
-Items 1 to 1,465 of 2,030.
+Items 1 to 1,465 of 2,031.
 
 [JSON data](../../../data/persona-pieces.json).
 
@@ -1075,6 +1075,7 @@ Items 1 to 1,465 of 2,030.
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/d3377352-cec4-4a87-acb2-3d639475441c/kitsune_mask_Thumbnail_0.png" width="64" alt=""> | Kitsune Mask | King Cube | 38111b23-4f56-1efe-414a-e364785354d1 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/b4b385c9-c271-4c5d-8c4f-4b924c3a8767/fox_mask_Thumbnail_0.png" width="64" alt=""> | Kitsune Mask | Monster Egg Studios | 3378b22d-f36f-ac82-e0e8-707bf2e85a2b |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/9d7d58a7-4460-4d1c-bfb6-69a1a45dc93c/Kitty_Face_Thumbnail_0.png" width="64" alt=""> | Kitty Face | Maca Designs | c4113a87-5c2a-f721-2b5a-96042af7ce74 |
+| <img src="https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/994408cc-265d-4382-85b6-cf03b38f9f4b/krampus_mask_Thumbnail_0.png" width="64" alt=""> | Krampus Mask | Minecraft | 803d2ffe-2998-4b17-ec94-5d648a7fee1d |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/483d9f89-b5c7-45fb-ad7d-2b16e2b10ef7/L-Tetrimino_Earrings_Thumbnail_0.png" width="64" alt=""> | L-Tetrimino Earrings | Minecraft | f68cc53c-7f2d-006f-9e3a-2dacb6de7114 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/ac246768-730e-421b-ae93-509bb7a405d5/chill_goggles_Thumbnail_0.png" width="64" alt=""> | Lander Pilot Goggles | Minecraft | d90cefff-bb3b-31b5-2f32-cb0540facf3f |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/fd2387d0-52f7-46c3-9eb5-70661bea7c0d/chill_visor_Thumbnail_0.png" width="64" alt=""> | Lander Visor | Minecraft | 570bc62a-555d-57ce-4e9b-161fa5880115 |
@@ -1472,4 +1473,3 @@ Items 1 to 1,465 of 2,030.
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/aca2b2a6-923b-4ef2-b66a-faa0f3dc522e/reindeermask_face_Thumbnail_0.png" width="64" alt=""> | Reindeer Mask | Polymaps | a21775ee-dc4b-a081-654d-4fc0f39dbec2 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/d13e12c6-03c4-42a6-939a-b09fad5b4345/reindeer_mask_Thumbnail_0.png" width="64" alt=""> | Reindeer Mask | Cubical | de03ef9d-7600-28e0-2084-2d6493beb5c1 |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/e5a8bb36-5db8-4312-802b-34f50ea1bf51/repo_personaitem_faceitem_Thumbnail_0.png" width="64" alt=""> | Repo | Lifeboat | 668aff76-6e0f-a9f3-cdb5-1116bb9b2428 |
-| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/522a7db4-16d8-4911-9829-657ec5f8fad5/RetroCreeperMask_Thumbnail_0.png" width="64" alt=""> | Retro Creeper Mask | Azerus Team | 78fcf9a1-e18c-10c3-bcf9-e8268981bfac |

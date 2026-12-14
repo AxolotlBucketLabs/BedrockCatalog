@@ -2,12 +2,13 @@
 
 # Face Accessory (Page 2 of 2)
 
-Items 1,466 to 2,030 of 2,030.
+Items 1,466 to 2,031 of 2,031.
 
 [JSON data](../../../data/persona-pieces.json).
 
 | Preview | Item | Creator | UUID |
 | --- | --- | --- | --- |
+| <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/522a7db4-16d8-4911-9829-657ec5f8fad5/RetroCreeperMask_Thumbnail_0.png" width="64" alt=""> | Retro Creeper Mask | Azerus Team | 78fcf9a1-e18c-10c3-bcf9-e8268981bfac |
 | <img src="https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/74b3a70b-d115-4155-ab70-406e2121eead/retro_goggles_Thumbnail_0.png" width="64" alt=""> | Retro Goggles | Lore Studios | 7e365768-d935-c32e-43e3-29fc964f7b28 |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/238afce0-7753-4f19-b14d-8a0639e787ed/Retro_Star_Sunglasses_Thumbnail_0.png" width="64" alt=""> | Retro Star Sunglasses | CHRONICOVERRIDE LLC | 1edc7e8b-5995-ce83-f2c7-afe8ee42868f |
 | <img src="https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/692d74fb-bdc6-4fa9-ba21-a8dd3257ba86/rgb_2024_sunglasses_Thumbnail_0.png" width="64" alt=""> | RGB 2024 Glasses | 5 Frame Studios | 95b82d3c-faa4-4361-98e5-b8d75c61bf07 |
